@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAEFDD"
+    tools:context=".VistaEmpleador">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardRegistro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:text="Registrar trabajo"
+                    android:textColor="#000000"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <!-- Nombre Trabajo -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre Trabajo"
+                    android:textColor="#0077B6"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/nombretrabajo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#90E0EF"
+                    android:hint="Nombre del trabajo"
+                    android:padding="10dp"
+                    android:textColor="#0D5BBC" />
+
+                <!-- Empresa -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre de la empresa"
+                    android:textColor="#0077B6"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/empresa"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#90E0EF"
+                    android:hint="Nombre de la empresa"
+                    android:padding="10dp"
+                    android:textColor="#0D5BBC" />
+
+                <!-- Descripción -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Descripción"
+                    android:textColor="#0077B6"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/descripcion"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="#90E0EF"
+                    android:hint="Descripción del trabajo"
+                    android:padding="10dp"
+                    android:textColor="#0D5BBC" />
+
+                <!-- Turno -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Turno"
+                    android:textColor="#0077B6"
+                    android:textSize="16sp" />
+
+                <Spinner
+                    android:id="@+id/turnos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@android:drawable/editbox_dropdown_light_frame"
+                    android:padding="6dp"
+                    android:spinnerMode="dialog" />
+
+                <!-- Categoría -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Categoría"
+                    android:textColor="#0077B6"
+                    android:textSize="16sp" />
+
+                <Spinner
+                    android:id="@+id/categoria"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@android:drawable/editbox_dropdown_light_frame"
+                    android:padding="6dp"
+                    android:spinnerMode="dialog" />
+
+                <!-- Fecha disponible -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Fecha disponible"
+                    android:textColor="#0077B6"
+                    android:textSize="16sp" />
+
+                <DatePicker
+                    android:id="@+id/fechaDisponible"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:datePickerMode="spinner"
+                    android:calendarViewShown="false"
+                    android:theme="@style/DatePickerCustom"/>
+
+                <!-- Botón para agregar más fechas -->
+                <Button
+                    android:id="@+id/btnAgregarFecha"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#FFB347"
+                    android:text="Agregar fecha"
+                    android:textColor="#000000" />
+
+                <!-- Botones principales -->
+                <Button
+                    android:id="@+id/Registrar"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#90E0EF"
+                    android:text="Registrar"
+                    android:textColor="#000000" />
+
+                <Button
+                    android:id="@+id/citas"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#90E0EF"
+                    android:text="Citas"
+                    android:textColor="#000" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

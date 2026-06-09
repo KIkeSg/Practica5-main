@@ -1,0 +1,77 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4E1C1"
+    android:padding="16dp">
+
+    <!-- Botón Mis Citas -->
+    <Button
+        android:id="@+id/btnMisCitas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mis Citas"
+        android:layout_gravity="end"
+        android:background="#90E0EF"
+        android:textColor="#000000"
+        android:padding="8dp"/>
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trabajos Disponibles"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#F8FAFC"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Spinner -->
+    <Spinner
+        android:id="@+id/spinnerCategorias"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="16dp"
+        android:background="#90E0EF"
+        android:padding="8dp" />
+
+    <!-- Texto cuando no hay trabajos -->
+    <TextView
+        android:id="@+id/txtEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No hay trabajos disponibles"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FF7F7F"
+        android:gravity="center"
+        android:padding="20dp"
+        android:visibility="gone" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#F8FAFC"
+        android:padding="10dp"
+        android:elevation="6dp">
+
+        <!-- RecyclerView de trabajos -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerTrabajos"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="vertical" />
+
+        <!-- ListView de citas (oculto por defecto) -->
+        <ListView
+            android:id="@+id/listViewCitas"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+</LinearLayout>

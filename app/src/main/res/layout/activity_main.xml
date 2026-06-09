@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+
+    android:background="#0077B6">
+
+
+    <ImageView
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:layout_marginBottom="15dp"
+        android:contentDescription="Logo de la app"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:id="@+id/bienvenido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido a ChamWorks"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:textColor="#F8FAFC"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.03"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:textAlignment="center"/>
+
+
+
+
+
+    <TextView
+        android:id="@+id/tvEslogan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="Conecta talento, impulsa oportunidades"
+
+        android:textSize="15sp"
+
+        android:textColor="#90E0EF"
+
+        android:fontFamily="sans-serif-light"
+
+        android:layout_marginBottom="18dp"/>
+
+
+
+
+    <View
+        android:layout_width="220dp"
+        android:layout_height="3dp"
+
+        android:background="#90E0EF"
+
+        android:layout_marginBottom="28dp"/>
+
+
+
+
+
+
+
+
+    <!-- Botón empleado -->
+
+    <Button
+        android:id="@+id/btnPagina1"
+        android:layout_width="240dp"
+        android:layout_height="55dp"
+
+        android:text="Iniciar sesión"
+
+        android:textAllCaps="false"
+
+        android:textSize="18sp"
+
+        android:textStyle="bold"
+
+        android:textColor="#FFFFFF"
+
+        android:backgroundTint="#FF7F7F"
+
+        android:fontFamily="sans-serif-medium"
+
+        android:layout_marginBottom="18dp"/>
+
+
+
+
+    <Button
+        android:id="@+id/btnPagina2"
+        android:layout_width="240dp"
+        android:layout_height="55dp"
+
+        android:text="Crear cuenta"
+
+        android:textAllCaps="false"
+
+        android:textSize="18sp"
+
+        android:textStyle="bold"
+
+        android:textColor="#FFFFFF"
+
+        android:backgroundTint="#90E0EF"
+
+        android:fontFamily="sans-serif-medium"/>
+</LinearLayout>

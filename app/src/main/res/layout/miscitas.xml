@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F8FAFC">
+
+    <ListView
+        android:id="@+id/listViewCitas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:divider="#0077B6"
+        android:dividerHeight="1dp"
+        android:background="#FFFFFF"/>
+</LinearLayout>
